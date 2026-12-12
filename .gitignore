@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+
+# Python
+venv/
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+credentials*.json
+secrets/
+
+# Local data and uploaded submissions
+*.db
+*.sqlite
+*.sqlite3
+data_store.json
+uploads/
+private_student_data/
+student_data/
+student_records/
+submissions/
+
+# Build output
+dist/
+dist-ssr/
+build/
+.next/
+
+# Logs, caches, and local files
+*.log
+logs/
+.cache/
+.vite/
+.mypy_cache/
+.ruff_cache/
+coverage/
+*.local
+.DS_Store
